@@ -1,26 +1,27 @@
 {
   "version": 4,
-  "assets": "https://yissok.github.io/pi-interpreter-dist/releases/345157ea5cb5b69d470e575fdd81b15710d4955f-38742091725-1",
+  "assets": "https://yissok.github.io/pi-interpreter-dist/releases/6a86183d2afb871f82ee35fc6e66316564839894-47303731562-1",
   "app": "pi-interpreter",
-  "global": "__sveltekit_10jhoih",
-  "start": "_app/immutable/entry/start.BXsh75Bm.js",
-  "appEntry": "_app/immutable/entry/app.DtOlN7YT.js",
+  "global": "__sveltekit_12kjzxt",
+  "start": "_app/immutable/entry/start.CzqBOMB3.js",
+  "appEntry": "_app/immutable/entry/app.D6eY1dAR.js",
   "styles": [],
   "scripts": [],
   "preloads": [
-    "https://yissok.github.io/pi-interpreter-dist/releases/345157ea5cb5b69d470e575fdd81b15710d4955f-38742091725-1/_app/immutable/entry/start.BXsh75Bm.js",
-    "https://yissok.github.io/pi-interpreter-dist/releases/345157ea5cb5b69d470e575fdd81b15710d4955f-38742091725-1/_app/immutable/chunks/CEE5MbCT.js",
-    "https://yissok.github.io/pi-interpreter-dist/releases/345157ea5cb5b69d470e575fdd81b15710d4955f-38742091725-1/_app/immutable/chunks/DUNKCjOQ.js",
-    "https://yissok.github.io/pi-interpreter-dist/releases/345157ea5cb5b69d470e575fdd81b15710d4955f-38742091725-1/_app/immutable/chunks/CDPZyq3G.js",
-    "https://yissok.github.io/pi-interpreter-dist/releases/345157ea5cb5b69d470e575fdd81b15710d4955f-38742091725-1/_app/immutable/entry/app.DtOlN7YT.js",
-    "https://yissok.github.io/pi-interpreter-dist/releases/345157ea5cb5b69d470e575fdd81b15710d4955f-38742091725-1/_app/immutable/chunks/CBWV6Gyw.js",
-    "https://yissok.github.io/pi-interpreter-dist/releases/345157ea5cb5b69d470e575fdd81b15710d4955f-38742091725-1/_app/immutable/chunks/DGbeJnR4.js",
-    "https://yissok.github.io/pi-interpreter-dist/releases/345157ea5cb5b69d470e575fdd81b15710d4955f-38742091725-1/_app/immutable/chunks/DzdfRO4-.js",
-    "https://yissok.github.io/pi-interpreter-dist/releases/345157ea5cb5b69d470e575fdd81b15710d4955f-38742091725-1/_app/immutable/chunks/LzvsoqGH.js",
-    "https://yissok.github.io/pi-interpreter-dist/releases/345157ea5cb5b69d470e575fdd81b15710d4955f-38742091725-1/_app/immutable/nodes/0.teF9gJXo.js"
+    "https://yissok.github.io/pi-interpreter-dist/releases/6a86183d2afb871f82ee35fc6e66316564839894-47303731562-1/_app/immutable/entry/start.CzqBOMB3.js",
+    "https://yissok.github.io/pi-interpreter-dist/releases/6a86183d2afb871f82ee35fc6e66316564839894-47303731562-1/_app/immutable/chunks/DWr5g8tr.js",
+    "https://yissok.github.io/pi-interpreter-dist/releases/6a86183d2afb871f82ee35fc6e66316564839894-47303731562-1/_app/immutable/chunks/Cm9e0tyf.js",
+    "https://yissok.github.io/pi-interpreter-dist/releases/6a86183d2afb871f82ee35fc6e66316564839894-47303731562-1/_app/immutable/chunks/De1_Exp1.js",
+    "https://yissok.github.io/pi-interpreter-dist/releases/6a86183d2afb871f82ee35fc6e66316564839894-47303731562-1/_app/immutable/entry/app.D6eY1dAR.js",
+    "https://yissok.github.io/pi-interpreter-dist/releases/6a86183d2afb871f82ee35fc6e66316564839894-47303731562-1/_app/immutable/chunks/Cw7bGiz4.js",
+    "https://yissok.github.io/pi-interpreter-dist/releases/6a86183d2afb871f82ee35fc6e66316564839894-47303731562-1/_app/immutable/chunks/XQ72Es7V.js",
+    "https://yissok.github.io/pi-interpreter-dist/releases/6a86183d2afb871f82ee35fc6e66316564839894-47303731562-1/_app/immutable/chunks/DpV4w_QP.js",
+    "https://yissok.github.io/pi-interpreter-dist/releases/6a86183d2afb871f82ee35fc6e66316564839894-47303731562-1/_app/immutable/chunks/DWiXZKU_.js",
+    "https://yissok.github.io/pi-interpreter-dist/releases/6a86183d2afb871f82ee35fc6e66316564839894-47303731562-1/_app/immutable/nodes/0.CiV7ix_B.js"
   ],
   "social": {
     "title": "Pi Interpreter",
     "description": "Send a Rust function and a string to your Pi, then inspect the result."
-  }
+  },
+  "viewport": "width=device-width, initial-scale=1, viewport-fit=cover"
 }
